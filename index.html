@@ -2273,8 +2273,7 @@
   #content.ed{position:relative;}
   .ed-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,1rem + 3vw,4rem);align-items:center;}
   .ed-brand{display:flex;align-items:center;gap:.8rem;margin:1.4rem 0 1rem;}
-  .ed-logo{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:#fff;
-    background:linear-gradient(135deg,#ff3d5a,#a17fe0 55%,#2dd4bf);box-shadow:0 12px 30px -12px #ff3d5a;}
+  .ed-logo{width:76px;height:76px;flex:none;border-radius:20px;object-fit:cover;box-shadow:0 0 0 1px rgba(125,249,255,.22),0 14px 34px -14px #38d6ff;}
   .ed-brand b{display:block;font-family:var(--font-display);font-size:1.3rem;font-weight:600;color:var(--text-primary);}
   .ed-brand small{font-family:var(--font-mono);font-size:.68rem;color:var(--text-secondary);}
   .ed-lead{color:var(--text-secondary);line-height:1.8;margin-bottom:1.4rem;max-width:52ch;}
@@ -4896,7 +4895,7 @@ function t(n){var p=Math.min((n-s)/d,1);el.textContent=Math.round(100*(1-Math.po
       <p class="section-label">// content creation</p>
       <h2 class="section-title">Technical<br><span class="grad-text">Educator</span></h2>
       <div class="divider"></div>
-      <div class="ed-brand"><span class="ed-logo">F</span><div><b>Fixha | <bdi lang="ar">حلها</bdi></b><small>YouTube @fixhaTech · TikTok @fixha_tech</small></div></div>
+      <div class="ed-brand"><img class="ed-logo" src="screens/fixha-logo.webp" width="256" height="256" alt="Fixha channel logo" loading="lazy"><div><b>Fixha | <bdi lang="ar">حلها</bdi></b><small>YouTube&nbsp;@fixhaTech · TikTok&nbsp;@fixha_tech</small></div></div>
       <p class="ed-lead">Practical Flutter content that bridges theory and real-world development — in Arabic and English — so beginners move faster.</p>
       <div class="ed-counters">
         <div class="ed-count reveal fade-up"><b class="counter-val" data-target="1000" id="c1">1,000+</b><span>Total followers</span></div>
