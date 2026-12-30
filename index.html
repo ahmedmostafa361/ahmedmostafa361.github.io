@@ -2461,11 +2461,12 @@
   .shot img{display:block;width:100%;height:auto;}
   .shot--full{padding-top:0;z-index:8;}
   [data-role="v1"] .shot-v1,[data-role="v2"] .shot-v2,[data-role="v3"] .shot-v3,
-  [data-role="v4"] .shot-v4,[data-role="v5"] .shot-v5,[data-role="v6"] .shot-v6{opacity:1;visibility:visible;transform:none;transition-delay:0s;}
+  [data-role="v4"] .shot-v4,[data-role="v5"] .shot-v5,[data-role="v6"] .shot-v6,[data-role="v7"] .shot-v7{opacity:1;visibility:visible;transform:none;transition-delay:0s;}
   .shots .phone-homebar{background:rgba(20,20,28,.5);}
   .shots .phone-glare{background:linear-gradient(115deg,rgba(255,255,255,.18),transparent 22%,transparent 78%,rgba(255,255,255,.06));}
   .mc-toggle--wrap{flex-wrap:wrap;justify-content:center;max-width:100%;border-radius:22px;}
   .mc-toggle--wrap button{padding:.42rem .68rem;}
+  @media(min-width:1025px){.spotlight--tansa .mc-toggle--wrap button{padding:.42rem clamp(.22rem,3.1vw - 1.8rem,.44rem);}}
   .lt-ledger{bottom:0;left:0;animation-delay:-3s;}
   /* keep the floating chips off the real screens */
   .lt-langs{top:0;}
@@ -3041,7 +3042,7 @@ function t(n){var p=Math.min((n-s)/d,1);el.textContent=Math.round(100*(1-Math.po
 
         <figure class="sp-visual">
           <div class="mc-toggle mc-toggle--wrap" role="group" aria-label="Preview La Tansa screens" data-role-toggle="tansaPhone">
-            <button type="button" data-role="v1" aria-pressed="true">Ask AI</button><button type="button" data-role="v2" aria-pressed="false">Voice</button><button type="button" data-role="v3" aria-pressed="false">Reminder</button><button type="button" data-role="v4" aria-pressed="false">Search</button><button type="button" data-role="v5" aria-pressed="false">Prayer</button><button type="button" data-role="v6" aria-pressed="false">Widgets</button>
+            <button type="button" data-role="v1" aria-pressed="true">Home</button><button type="button" data-role="v2" aria-pressed="false">Reminder</button><button type="button" data-role="v3" aria-pressed="false">Search</button><button type="button" data-role="v4" aria-pressed="false">Prayer</button><button type="button" data-role="v5" aria-pressed="false">Voice</button><button type="button" data-role="v6" aria-pressed="false">Widgets</button><button type="button" data-role="v7" aria-pressed="false">Ask AI</button>
           </div>
           <div class="sp-stage">
             <div class="sp-orb sp-orb--a" aria-hidden="true"></div>
@@ -3067,12 +3068,13 @@ function t(n){var p=Math.min((n-s)/d,1);el.textContent=Math.round(100*(1-Math.po
                   <div class="phone-screen shots">
                     <div class="phone-island" aria-hidden="true"></div>
                     <div class="phone-status" aria-hidden="true"><span>9:41</span><svg width="38" height="11" viewBox="0 0 38 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/><rect x="21" y="1" width="15" height="9" rx="2.5" fill="none" stroke="currentColor"/><rect x="22.6" y="2.6" width="10" height="5.8" rx="1.3"/><rect x="36.6" y="3.8" width="1.4" height="3.4" rx=".7"/></svg></div>
-                    <div class="shot shot-v1" style="background:#f8fafc"><img src="screens/latansa-ai-answer.webp" width="540" height="1071" alt="La Tansa: an AI answer about a car insurance policy, with the source document it came from" loading="lazy" decoding="async"></div>
-                    <div class="shot shot-v2" style="background:#f6f9fe"><img src="screens/latansa-voice.webp" width="540" height="1071" alt="La Tansa: speaking a reminder, which the app turns into text" loading="lazy" decoding="async"></div>
-                    <div class="shot shot-v3" style="background:#f8fafc"><img src="screens/latansa-reminder.webp" width="540" height="1071" alt="La Tansa: reminder details for a dentist appointment with date, time, alerts and time zone" loading="lazy" decoding="async"></div>
-                    <div class="shot shot-v4" style="background:#f8fafc"><img src="screens/latansa-search.webp" width="540" height="1071" alt="La Tansa: search results for the word insurance across documents, notes and reminders" loading="lazy" decoding="async"></div>
-                    <div class="shot shot-v5" style="background:#f8fafc"><img src="screens/latansa-prayer.webp" width="540" height="1071" alt="La Tansa: prayer times for Riyadh with a countdown to Fajr and an alert for each prayer" loading="lazy" decoding="async"></div>
+                    <div class="shot shot-v1" style="background:#f8f9fb"><img src="screens/latansa-home.webp" width="540" height="1071" alt="La Tansa: the home screen, with voice, note, capture and upload shortcuts and the upcoming reminders" loading="lazy" decoding="async"></div>
+                    <div class="shot shot-v2" style="background:#f8fafc"><img src="screens/latansa-reminder.webp" width="540" height="1071" alt="La Tansa: reminder details for a dentist appointment with date, time, alerts and time zone" loading="lazy" decoding="async"></div>
+                    <div class="shot shot-v3" style="background:#f8fafc"><img src="screens/latansa-search.webp" width="540" height="1071" alt="La Tansa: search results for the word insurance across documents, notes and reminders" loading="lazy" decoding="async"></div>
+                    <div class="shot shot-v4" style="background:#f8fafc"><img src="screens/latansa-prayer.webp" width="540" height="1071" alt="La Tansa: prayer times for Riyadh with a countdown to Fajr and an alert for each prayer" loading="lazy" decoding="async"></div>
+                    <div class="shot shot-v5" style="background:#f6f9fe"><img src="screens/latansa-voice.webp" width="540" height="1071" alt="La Tansa: speaking a reminder, which the app turns into text" loading="lazy" decoding="async"></div>
                     <div class="shot shot-v6 shot--full" style="background:#040810"><img src="screens/latansa-widgets.webp" width="540" height="1170" alt="La Tansa: reminders and prayer times widgets on the iPhone home screen" loading="lazy" decoding="async"></div>
+                    <div class="shot shot-v7" style="background:#f8fafc"><img src="screens/latansa-ai-answer.webp" width="540" height="1071" alt="La Tansa: an AI answer about a car insurance policy, with the source document it came from" loading="lazy" decoding="async"></div>
                     <div class="phone-homebar" aria-hidden="true"></div>
                     <div class="phone-glare" aria-hidden="true"></div>
                   </div>
